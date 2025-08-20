@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		E20601342E55C83000AA3CC8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E206011E2E55C82E00AA3CC8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E20601252E55C82E00AA3CC8;
+			remoteInfo = "openid4vp-deep-link";
+		};
+		E206013E2E55C83000AA3CC8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E206011E2E55C82E00AA3CC8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E20601252E55C82E00AA3CC8;
+			remoteInfo = "openid4vp-deep-link";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E20601262E55C82E00AA3CC8 /* openid4vp-deep-link.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "openid4vp-deep-link.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E20601332E55C83000AA3CC8 /* openid4vp-deep-linkTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "openid4vp-deep-linkTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E206013D2E55C83000AA3CC8 /* openid4vp-deep-linkUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "openid4vp-deep-linkUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E20601282E55C82E00AA3CC8 /* openid4vp-deep-link */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "openid4vp-deep-link";
+			sourceTree = "<group>";
+		};
+		E20601362E55C83000AA3CC8 /* openid4vp-deep-linkTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "openid4vp-deep-linkTests";
+			sourceTree = "<group>";
+		};
+		E20601402E55C83000AA3CC8 /* openid4vp-deep-linkUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "openid4vp-deep-linkUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E20601232E55C82E00AA3CC8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E20601302E55C83000AA3CC8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E206013A2E55C83000AA3CC8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E206011D2E55C82E00AA3CC8 = {
+			isa = PBXGroup;
+			children = (
+				E20601282E55C82E00AA3CC8 /* openid4vp-deep-link */,
+				E20601362E55C83000AA3CC8 /* openid4vp-deep-linkTests */,
+				E20601402E55C83000AA3CC8 /* openid4vp-deep-linkUITests */,
+				E20601272E55C82E00AA3CC8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E20601272E55C82E00AA3CC8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E20601262E55C82E00AA3CC8 /* openid4vp-deep-link.app */,
+				E20601332E55C83000AA3CC8 /* openid4vp-deep-linkTests.xctest */,
+				E206013D2E55C83000AA3CC8 /* openid4vp-deep-linkUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E20601252E55C82E00AA3CC8 /* openid4vp-deep-link */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E20601472E55C83000AA3CC8 /* Build configuration list for PBXNativeTarget "openid4vp-deep-link" */;
+			buildPhases = (
+				E20601222E55C82E00AA3CC8 /* Sources */,
+				E20601232E55C82E00AA3CC8 /* Frameworks */,
+				E20601242E55C82E00AA3CC8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E20601282E55C82E00AA3CC8 /* openid4vp-deep-link */,
+			);
+			name = "openid4vp-deep-link";
+			packageProductDependencies = (
+			);
+			productName = "openid4vp-deep-link";
+			productReference = E20601262E55C82E00AA3CC8 /* openid4vp-deep-link.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E20601322E55C83000AA3CC8 /* openid4vp-deep-linkTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E206014A2E55C83000AA3CC8 /* Build configuration list for PBXNativeTarget "openid4vp-deep-linkTests" */;
+			buildPhases = (
+				E206012F2E55C83000AA3CC8 /* Sources */,
+				E20601302E55C83000AA3CC8 /* Frameworks */,
+				E20601312E55C83000AA3CC8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E20601352E55C83000AA3CC8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E20601362E55C83000AA3CC8 /* openid4vp-deep-linkTests */,
+			);
+			name = "openid4vp-deep-linkTests";
+			packageProductDependencies = (
+			);
+			productName = "openid4vp-deep-linkTests";
+			productReference = E20601332E55C83000AA3CC8 /* openid4vp-deep-linkTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E206013C2E55C83000AA3CC8 /* openid4vp-deep-linkUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E206014D2E55C83000AA3CC8 /* Build configuration list for PBXNativeTarget "openid4vp-deep-linkUITests" */;
+			buildPhases = (
+				E20601392E55C83000AA3CC8 /* Sources */,
+				E206013A2E55C83000AA3CC8 /* Frameworks */,
+				E206013B2E55C83000AA3CC8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E206013F2E55C83000AA3CC8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E20601402E55C83000AA3CC8 /* openid4vp-deep-linkUITests */,
+			);
+			name = "openid4vp-deep-linkUITests";
+			packageProductDependencies = (
+			);
+			productName = "openid4vp-deep-linkUITests";
+			productReference = E206013D2E55C83000AA3CC8 /* openid4vp-deep-linkUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E206011E2E55C82E00AA3CC8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					E20601252E55C82E00AA3CC8 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					E20601322E55C83000AA3CC8 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = E20601252E55C82E00AA3CC8;
+					};
+					E206013C2E55C83000AA3CC8 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = E20601252E55C82E00AA3CC8;
+					};
+				};
+			};
+			buildConfigurationList = E20601212E55C82E00AA3CC8 /* Build configuration list for PBXProject "openid4vp-deep-link" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E206011D2E55C82E00AA3CC8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E20601272E55C82E00AA3CC8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E20601252E55C82E00AA3CC8 /* openid4vp-deep-link */,
+				E20601322E55C83000AA3CC8 /* openid4vp-deep-linkTests */,
+				E206013C2E55C83000AA3CC8 /* openid4vp-deep-linkUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E20601242E55C82E00AA3CC8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E20601312E55C83000AA3CC8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E206013B2E55C83000AA3CC8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E20601222E55C82E00AA3CC8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E206012F2E55C83000AA3CC8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E20601392E55C83000AA3CC8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E20601352E55C83000AA3CC8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E20601252E55C82E00AA3CC8 /* openid4vp-deep-link */;
+			targetProxy = E20601342E55C83000AA3CC8 /* PBXContainerItemProxy */;
+		};
+		E206013F2E55C83000AA3CC8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E20601252E55C82E00AA3CC8 /* openid4vp-deep-link */;
+			targetProxy = E206013E2E55C83000AA3CC8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E20601452E55C83000AA3CC8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E20601462E55C83000AA3CC8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E20601482E55C83000AA3CC8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.github.ric03.openid4vp-deep-link";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E20601492E55C83000AA3CC8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.github.ric03.openid4vp-deep-link";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E206014B2E55C83000AA3CC8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.github.ric03.openid4vp-deep-linkTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/openid4vp-deep-link.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/openid4vp-deep-link";
+			};
+			name = Debug;
+		};
+		E206014C2E55C83000AA3CC8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.github.ric03.openid4vp-deep-linkTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/openid4vp-deep-link.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/openid4vp-deep-link";
+			};
+			name = Release;
+		};
+		E206014E2E55C83000AA3CC8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.github.ric03.openid4vp-deep-linkUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "openid4vp-deep-link";
+			};
+			name = Debug;
+		};
+		E206014F2E55C83000AA3CC8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.github.ric03.openid4vp-deep-linkUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "openid4vp-deep-link";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E20601212E55C82E00AA3CC8 /* Build configuration list for PBXProject "openid4vp-deep-link" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E20601452E55C83000AA3CC8 /* Debug */,
+				E20601462E55C83000AA3CC8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E20601472E55C83000AA3CC8 /* Build configuration list for PBXNativeTarget "openid4vp-deep-link" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E20601482E55C83000AA3CC8 /* Debug */,
+				E20601492E55C83000AA3CC8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E206014A2E55C83000AA3CC8 /* Build configuration list for PBXNativeTarget "openid4vp-deep-linkTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E206014B2E55C83000AA3CC8 /* Debug */,
+				E206014C2E55C83000AA3CC8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E206014D2E55C83000AA3CC8 /* Build configuration list for PBXNativeTarget "openid4vp-deep-linkUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E206014E2E55C83000AA3CC8 /* Debug */,
+				E206014F2E55C83000AA3CC8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E206011E2E55C82E00AA3CC8 /* Project object */;
+}
